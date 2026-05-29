@@ -150,8 +150,6 @@ Only the inflow velocity is considered.
 Notes:
 
 * Parameters are time-independent
-* No train/test split is applied
-* Discarded trajectories are excluded from evaluation
 
 ---
 
